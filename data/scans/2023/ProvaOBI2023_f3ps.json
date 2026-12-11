@@ -1,0 +1,39 @@
+{
+  "year": 2023,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2023/provas/ProvaOBI2023_f3ps.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2023/fase3/programacao/",
+  "slug": "ProvaOBI2023_f3ps",
+  "pageCount": 15,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Pirâmide",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Transportes",
+      "startPage": 5,
+      "endPage": 8
+    },
+    {
+      "title": "Oficina Mecânica",
+      "startPage": 9,
+      "endPage": 11
+    },
+    {
+      "title": "Trio de Bonecas",
+      "startPage": 12,
+      "endPage": 13
+    },
+    {
+      "title": "Fast-Food",
+      "startPage": 14,
+      "endPage": 15
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

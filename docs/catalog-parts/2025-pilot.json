@@ -1,0 +1,14 @@
+[
+  {
+    "id": "obi2025-f1p2-festa-junina",
+    "title": "Festa Junina",
+    "year": 2025,
+    "modality": "Programming",
+    "phase": "Phase 1",
+    "level": "Level 2",
+    "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/",
+    "pdf": "exercises/2025/obi2025-f1p2-festa-junina/statement.pdf",
+    "package": "exercises/2025/obi2025-f1p2-festa-junina/obi2025-f1p2-festa-junina.xide",
+    "sha256": "exercises/2025/obi2025-f1p2-festa-junina/obi2025-f1p2-festa-junina.xide.sha256"
+  }
+]

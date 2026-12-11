@@ -1,0 +1,39 @@
+{
+  "year": 2020,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/provas/ProvaOBI2020_f3p2.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2020/fase3/programacao/",
+  "slug": "ProvaOBI2020_f3p2",
+  "pageCount": 12,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Atlanta",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Candidatas",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Rede social",
+      "startPage": 7,
+      "endPage": 8
+    },
+    {
+      "title": "Jogo do Preto e Branco",
+      "startPage": 9,
+      "endPage": 10
+    },
+    {
+      "title": "Trem da mina",
+      "startPage": 11,
+      "endPage": 12
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

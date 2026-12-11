@@ -1,0 +1,34 @@
+{
+  "year": 2025,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_f3pj.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/fase3/programacao/",
+  "slug": "ProvaOBI2025_f3pj",
+  "pageCount": 12,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Sacolas",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Fotos de Relíquias",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Fitas Verde-amarelas",
+      "startPage": 7,
+      "endPage": 10
+    },
+    {
+      "title": "Empregos de Júlio",
+      "startPage": 11,
+      "endPage": 12
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

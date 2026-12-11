@@ -1,0 +1,29 @@
+{
+  "year": 2021,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/provas/ProvaOBI2021_f1p1.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2021/fase1/programacao/",
+  "slug": "ProvaOBI2021_f1p1",
+  "pageCount": 7,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Torneio de tênis",
+      "startPage": 3,
+      "endPage": 3
+    },
+    {
+      "title": "Tempo de resposta",
+      "startPage": 4,
+      "endPage": 5
+    },
+    {
+      "title": "Zero para cancelar",
+      "startPage": 6,
+      "endPage": 7
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

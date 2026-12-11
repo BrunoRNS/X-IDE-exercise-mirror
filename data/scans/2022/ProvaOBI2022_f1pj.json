@@ -1,0 +1,29 @@
+{
+  "year": 2022,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/provas/ProvaOBI2022_f1pj.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2022/fase1/programacao/",
+  "slug": "ProvaOBI2022_f1pj",
+  "pageCount": 7,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Cinema",
+      "startPage": 3,
+      "endPage": 3
+    },
+    {
+      "title": "Hotel",
+      "startPage": 4,
+      "endPage": 5
+    },
+    {
+      "title": "Quadrado Mágico",
+      "startPage": 6,
+      "endPage": 7
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

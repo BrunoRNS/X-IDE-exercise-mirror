@@ -1,0 +1,29 @@
+{
+  "year": 2020,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/provas/ProvaOBI2020_f2pj.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2020/fase2/programacao/",
+  "slug": "ProvaOBI2020_f2pj",
+  "pageCount": 7,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Dona Lesma",
+      "startPage": 3,
+      "endPage": 3
+    },
+    {
+      "title": "Palavras Cruzadas",
+      "startPage": 4,
+      "endPage": 5
+    },
+    {
+      "title": "Jogo dos Pinos",
+      "startPage": 6,
+      "endPage": 7
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

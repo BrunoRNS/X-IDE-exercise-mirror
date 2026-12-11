@@ -1,0 +1,29 @@
+{
+  "year": 2024,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/provas/ProvaOBI2024_f1pj.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2024/fase1/programacao/cadernos/",
+  "slug": "ProvaOBI2024_f1pj",
+  "pageCount": 8,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Ogro",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Concurso",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Bactérias",
+      "startPage": 7,
+      "endPage": 8
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

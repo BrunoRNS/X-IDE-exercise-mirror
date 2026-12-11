@@ -1,0 +1,34 @@
+{
+  "year": 2024,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/provas/ProvaOBI2024_cfpj.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2024/cfobi/programacao/cadernos/",
+  "slug": "ProvaOBI2024_cfpj",
+  "pageCount": 14,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Altura da árvore",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Vale-presente",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Aventura na floresta mágica",
+      "startPage": 7,
+      "endPage": 8
+    },
+    {
+      "title": "Fábrica de tesouras",
+      "startPage": 9,
+      "endPage": 14
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

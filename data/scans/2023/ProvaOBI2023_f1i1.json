@@ -1,0 +1,26 @@
+{
+  "year": 2023,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2023/provas/ProvaOBI2023_f1i1.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2023/fase1/iniciacao/",
+  "slug": "ProvaOBI2023_f1i1",
+  "pageCount": 5,
+  "layout": "multiple-choice-questao",
+  "questionCount": 15,
+  "questionPages": [
+    {
+      "page": 3,
+      "count": 5
+    },
+    {
+      "page": 4,
+      "count": 5
+    },
+    {
+      "page": 5,
+      "count": 5
+    }
+  ],
+  "convertible": false,
+  "status": "scanned"
+}

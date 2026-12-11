@@ -1,0 +1,418 @@
+[
+  {
+    "id": "obi2025-f1p2-festa-junina",
+    "title": "Festa Junina",
+    "year": 2025,
+    "modality": "Programming",
+    "level": "Level 2",
+    "phase": "Phase 1",
+    "sourcePdf": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_f1p2.pdf",
+    "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/",
+    "startPage": 3,
+    "endPage": 4,
+    "bigo": "n1",
+    "recommentation": "O(1): the three buildings lie on one straight street, so the cheapest tour is to walk from the school to the nearer extreme, continue to the other extreme, and return. That distance is twice the gap between the smallest and largest positions; compare the three integers directly instead of simulating both visit orders.",
+    "exampleCodes": [
+      {
+        "lang": "python",
+        "code": "positions = [int(input()) for _ in range(3)]\nprint(2 * (max(positions) - min(positions)))\n"
+      },
+      {
+        "lang": "kotlin",
+        "code": "val positions = List(3) { readln().trim().toInt() }\nprintln(2 * (positions.maxOrNull()!! - positions.minOrNull()!!))\n"
+      },
+      {
+        "lang": "java",
+        "code": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int school = sc.nextInt();\n        int market = sc.nextInt();\n        int shop = sc.nextInt();\n        int lowest = Math.min(school, Math.min(market, shop));\n        int highest = Math.max(school, Math.max(market, shop));\n        System.out.println(2 * (highest - lowest));\n    }\n}\n"
+      },
+      {
+        "lang": "cpp",
+        "code": "#include <algorithm>\n#include <iostream>\n\nint main() {\n    int school, market, shop;\n    std::cin >> school >> market >> shop;\n    int lowest = std::min({school, market, shop});\n    int highest = std::max({school, market, shop});\n    std::cout << 2 * (highest - lowest) << '\\n';\n    return 0;\n}\n"
+      },
+      {
+        "lang": "c",
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int school, market, shop;\n    if (scanf(\"%d %d %d\", &school, &market, &shop) != 3) return 1;\n    int lowest = school;\n    int highest = school;\n    int others[2] = {market, shop};\n    for (int i = 0; i < 2; i++) {\n        if (others[i] < lowest) lowest = others[i];\n        if (others[i] > highest) highest = others[i];\n    }\n    printf(\"%d\\n\", 2 * (highest - lowest));\n    return 0;\n}\n"
+      },
+      {
+        "lang": "csharp",
+        "code": "using System;\n\nclass Program {\n    static void Main() {\n        int school = int.Parse(Console.ReadLine());\n        int market = int.Parse(Console.ReadLine());\n        int shop = int.Parse(Console.ReadLine());\n        int lowest = Math.Min(school, Math.Min(market, shop));\n        int highest = Math.Max(school, Math.Max(market, shop));\n        Console.WriteLine(2 * (highest - lowest));\n    }\n}\n"
+      },
+      {
+        "lang": "rust",
+        "code": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let positions: Vec<i32> = input\n        .split_whitespace()\n        .map(|value| value.parse().unwrap())\n        .collect();\n    let lowest = positions.iter().min().unwrap();\n    let highest = positions.iter().max().unwrap();\n    println!(\"{}\", 2 * (highest - lowest));\n}\n"
+      },
+      {
+        "lang": "go",
+        "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    var school, market, shop int\n    fmt.Scan(&school, &market, &shop)\n    lowest, highest := school, school\n    for _, position := range []int{market, shop} {\n        if position < lowest {\n            lowest = position\n        }\n        if position > highest {\n            highest = position\n        }\n    }\n    fmt.Println(2 * (highest - lowest))\n}\n"
+      },
+      {
+        "lang": "groovy",
+        "code": "def positions = System.in.withReader { reader ->\n    reader.readLines().collect { line -> line.trim() }.findAll { line -> line }.collect { line -> line.toInteger() }\n}\nprintln 2 * (positions.max() - positions.min())\n"
+      },
+      {
+        "lang": "javascript",
+        "code": "const fs = require(\"fs\");\nconst positions = fs.readFileSync(0, \"utf8\").trim().split(/\\s+/).map(Number);\nconst lowest = Math.min(...positions);\nconst highest = Math.max(...positions);\nconsole.log(2 * (highest - lowest));\n"
+      }
+    ],
+    "subtasks": [
+      {
+        "name": "School between the other two buildings",
+        "points": 30,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "30\n10\n50\n",
+            "expectedOutput": "80\n"
+          },
+          {
+            "input": "50\n30\n10\n",
+            "expectedOutput": "80\n"
+          }
+        ]
+      },
+      {
+        "name": "School at one end of the street",
+        "points": 35,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "0\n250\n100\n",
+            "expectedOutput": "500\n"
+          },
+          {
+            "input": "100\n250\n0\n",
+            "expectedOutput": "500\n"
+          }
+        ]
+      },
+      {
+        "name": "Nearly the widest possible spread",
+        "points": 35,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "999\n1\n400\n",
+            "expectedOutput": "1996\n"
+          },
+          {
+            "input": "400\n999\n1\n",
+            "expectedOutput": "1996\n"
+          }
+        ]
+      }
+    ],
+    "examples": []
+  },
+  {
+    "id": "obi2025-f1p2-dieta",
+    "title": "Dieta",
+    "year": 2025,
+    "modality": "Programming",
+    "level": "Level 2",
+    "phase": "Phase 1",
+    "sourcePdf": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_f1p2.pdf",
+    "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/",
+    "startPage": 5,
+    "endPage": 6,
+    "bigo": "n",
+    "recommentation": "O(N): each meal contributes 4P + 9G + 4C calories, so one pass over the N meals is enough. Accumulate the total in a 64-bit integer (the total can reach 300000), then print M minus that total; do not store the meals or search for a subset, because every listed meal was already eaten.",
+    "exampleCodes": [
+      {
+        "lang": "python",
+        "code": "meal_count, limit = map(int, input().split())\ntotal = 0\nfor _ in range(meal_count):\n    protein, fat, carbs = map(int, input().split())\n    total += 4 * protein + 9 * fat + 4 * carbs\nprint(limit - total)\n"
+      },
+      {
+        "lang": "kotlin",
+        "code": "val (mealCount, limit) = readln().trim().split(\" \").map { it.toLong() }\nvar total = 0L\nrepeat(mealCount.toInt()) {\n    val (protein, fat, carbs) = readln().trim().split(\" \").map { it.toLong() }\n    total += 4L * protein + 9L * fat + 4L * carbs\n}\nprintln(limit - total)\n"
+      },
+      {
+        "lang": "java",
+        "code": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int meals = sc.nextInt();\n        int limit = sc.nextInt();\n        long total = 0;\n        for (int i = 0; i < meals; i++) {\n            int protein = sc.nextInt();\n            int fat = sc.nextInt();\n            int carbs = sc.nextInt();\n            total += 4L * protein + 9L * fat + 4L * carbs;\n        }\n        System.out.println(limit - total);\n    }\n}\n"
+      },
+      {
+        "lang": "cpp",
+        "code": "#include <iostream>\n\nint main() {\n    int meals;\n    long long limit;\n    std::cin >> meals >> limit;\n    long long total = 0;\n    for (int i = 0; i < meals; ++i) {\n        long long protein, fat, carbs;\n        std::cin >> protein >> fat >> carbs;\n        total += 4 * protein + 9 * fat + 4 * carbs;\n    }\n    std::cout << limit - total << '\\n';\n    return 0;\n}\n"
+      },
+      {
+        "lang": "c",
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int meals;\n    long long limit;\n    if (scanf(\"%d %lld\", &meals, &limit) != 2) return 1;\n    long long total = 0;\n    for (int i = 0; i < meals; i++) {\n        long long protein, fat, carbs;\n        if (scanf(\"%lld %lld %lld\", &protein, &fat, &carbs) != 3) return 1;\n        total += 4 * protein + 9 * fat + 4 * carbs;\n    }\n    printf(\"%lld\\n\", limit - total);\n    return 0;\n}\n"
+      },
+      {
+        "lang": "csharp",
+        "code": "using System;\n\nclass Program {\n    static void Main() {\n        string[] first = Console.ReadLine().Split(' ');\n        int meals = int.Parse(first[0]);\n        long limit = long.Parse(first[1]);\n        long total = 0;\n        for (int i = 0; i < meals; i++) {\n            string[] parts = Console.ReadLine().Split(' ');\n            long protein = long.Parse(parts[0]);\n            long fat = long.Parse(parts[1]);\n            long carbs = long.Parse(parts[2]);\n            total += 4 * protein + 9 * fat + 4 * carbs;\n        }\n        Console.WriteLine(limit - total);\n    }\n}\n"
+      },
+      {
+        "lang": "rust",
+        "code": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let values: Vec<i64> = input\n        .split_whitespace()\n        .map(|value| value.parse().unwrap())\n        .collect();\n    let meals = values[0] as usize;\n    let limit = values[1];\n    let mut total = 0i64;\n    for meal in 0..meals {\n        let base = 2 + 3 * meal;\n        total += 4 * values[base] + 9 * values[base + 1] + 4 * values[base + 2];\n    }\n    println!(\"{}\", limit - total);\n}\n"
+      },
+      {
+        "lang": "go",
+        "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    var meals int\n    var limit int64\n    fmt.Scan(&meals, &limit)\n    var total int64\n    for i := 0; i < meals; i++ {\n        var protein, fat, carbs int64\n        fmt.Scan(&protein, &fat, &carbs)\n        total += 4*protein + 9*fat + 4*carbs\n    }\n    fmt.Println(limit - total)\n}\n"
+      },
+      {
+        "lang": "groovy",
+        "code": "def tokens = System.in.withReader { reader ->\n    reader.readLines().collect { line -> line.trim() }.findAll { line -> line }.join(\" \").split(\" \")\n}\ndef mealCount = tokens[0].toInteger()\ndef limit = tokens[1].toLong()\nlong total = 0\nfor (int i = 0; i < mealCount; i++) {\n    def protein = tokens[2 + 3 * i].toLong()\n    def fat = tokens[3 + 3 * i].toLong()\n    def carbs = tokens[4 + 3 * i].toLong()\n    total += 4 * protein + 9 * fat + 4 * carbs\n}\nprintln limit - total\n"
+      },
+      {
+        "lang": "javascript",
+        "code": "const fs = require(\"fs\");\nconst data = fs.readFileSync(0, \"utf8\").trim().split(/\\s+/).map(Number);\nconst meals = data[0];\nconst limit = data[1];\nlet total = 0;\nfor (let i = 0; i < meals; i++) {\n    const base = 2 + 3 * i;\n    total += 4 * data[base] + 9 * data[base + 1] + 4 * data[base + 2];\n}\nconsole.log(limit - total);\n"
+      }
+    ],
+    "subtasks": [
+      {
+        "name": "One meal below the limit",
+        "points": 30,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "1 800\n20 15 10\n",
+            "expectedOutput": "545\n"
+          },
+          {
+            "input": "1 500\n10 10 5\n",
+            "expectedOutput": "?\n"
+          }
+        ]
+      },
+      {
+        "name": "Three meals with mixed macros",
+        "points": 40,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "3 4000\n30 5 20\n25 10 15\n40 8 30\n",
+            "expectedOutput": "3153\n"
+          },
+          {
+            "input": "3 1000\n10 10 10\n20 5 5\n30 1 1\n",
+            "expectedOutput": "?\n"
+          }
+        ]
+      },
+      {
+        "name": "Limit exactly consumed",
+        "points": 30,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "2 820\n50 20 25\n10 20 30\n",
+            "expectedOutput": "0\n"
+          },
+          {
+            "input": "2 480\n10 10 10\n20 10 10\n",
+            "expectedOutput": "?\n"
+          }
+        ]
+      }
+    ],
+    "examples": []
+  },
+  {
+    "id": "obi2025-f1p2-cafeteria",
+    "title": "Cafeteria",
+    "year": 2025,
+    "modality": "Programming",
+    "level": "Level 2",
+    "phase": "Phase 1",
+    "sourcePdf": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_f1p2.pdf",
+    "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/",
+    "startPage": 7,
+    "endPage": 9,
+    "bigo": "n1",
+    "recommentation": "O(1): the milk volume for k espresso doses is C - k*D, and k only ranges from 0 to C/D, at most 50 values because C <= 500 and D >= 10. Test those values for the interval [A, B]. Algebraically this asks whether a multiple of D lies in [C-B, C-A]; either scan the small bounded range or use that interval check.",
+    "exampleCodes": [
+      {
+        "lang": "python",
+        "code": "minimum = int(input())\nmaximum = int(input())\ncapacity = int(input())\ndose = int(input())\nanswer = \"N\"\nfor doses in range(capacity // dose + 1):\n    milk = capacity - doses * dose\n    if minimum <= milk <= maximum:\n        answer = \"S\"\n        break\nprint(answer)\n"
+      },
+      {
+        "lang": "kotlin",
+        "code": "val minimum = readln().trim().toInt()\nval maximum = readln().trim().toInt()\nval capacity = readln().trim().toInt()\nval dose = readln().trim().toInt()\nvar possible = false\nfor (doses in 0..capacity / dose) {\n    val milk = capacity - doses * dose\n    if (milk in minimum..maximum) {\n        possible = true\n        break\n    }\n}\nprintln(if (possible) \"S\" else \"N\")\n"
+      },
+      {
+        "lang": "java",
+        "code": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int minimum = sc.nextInt();\n        int maximum = sc.nextInt();\n        int capacity = sc.nextInt();\n        int dose = sc.nextInt();\n        String answer = \"N\";\n        for (int doses = 0; doses <= capacity / dose; doses++) {\n            int milk = capacity - doses * dose;\n            if (milk >= minimum && milk <= maximum) {\n                answer = \"S\";\n                break;\n            }\n        }\n        System.out.println(answer);\n    }\n}\n"
+      },
+      {
+        "lang": "cpp",
+        "code": "#include <iostream>\n\nint main() {\n    int minimum, maximum, capacity, dose;\n    std::cin >> minimum >> maximum >> capacity >> dose;\n    bool possible = false;\n    for (int doses = 0; doses <= capacity / dose; ++doses) {\n        int milk = capacity - doses * dose;\n        if (milk >= minimum && milk <= maximum) {\n            possible = true;\n            break;\n        }\n    }\n    std::cout << (possible ? \"S\" : \"N\") << '\\n';\n    return 0;\n}\n"
+      },
+      {
+        "lang": "c",
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int minimum, maximum, capacity, dose;\n    if (scanf(\"%d %d %d %d\", &minimum, &maximum, &capacity, &dose) != 4) return 1;\n    char answer = 'N';\n    for (int doses = 0; doses <= capacity / dose; doses++) {\n        int milk = capacity - doses * dose;\n        if (milk >= minimum && milk <= maximum) {\n            answer = 'S';\n            break;\n        }\n    }\n    printf(\"%c\\n\", answer);\n    return 0;\n}\n"
+      },
+      {
+        "lang": "csharp",
+        "code": "using System;\n\nclass Program {\n    static void Main() {\n        int minimum = int.Parse(Console.ReadLine());\n        int maximum = int.Parse(Console.ReadLine());\n        int capacity = int.Parse(Console.ReadLine());\n        int dose = int.Parse(Console.ReadLine());\n        string answer = \"N\";\n        for (int doses = 0; doses <= capacity / dose; doses++) {\n            int milk = capacity - doses * dose;\n            if (milk >= minimum && milk <= maximum) {\n                answer = \"S\";\n                break;\n            }\n        }\n        Console.WriteLine(answer);\n    }\n}\n"
+      },
+      {
+        "lang": "rust",
+        "code": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let values: Vec<i32> = input\n        .split_whitespace()\n        .map(|value| value.parse().unwrap())\n        .collect();\n    let (minimum, maximum, capacity, dose) = (values[0], values[1], values[2], values[3]);\n    let mut possible = false;\n    for doses in 0..=capacity / dose {\n        let milk = capacity - doses * dose;\n        if milk >= minimum && milk <= maximum {\n            possible = true;\n            break;\n        }\n    }\n    println!(\"{}\", if possible { \"S\" } else { \"N\" });\n}\n"
+      },
+      {
+        "lang": "go",
+        "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    var minimum, maximum, capacity, dose int\n    fmt.Scan(&minimum, &maximum, &capacity, &dose)\n    answer := \"N\"\n    for doses := 0; doses <= capacity/dose; doses++ {\n        milk := capacity - doses*dose\n        if milk >= minimum && milk <= maximum {\n            answer = \"S\"\n            break\n        }\n    }\n    fmt.Println(answer)\n}\n"
+      },
+      {
+        "lang": "groovy",
+        "code": "def values = System.in.withReader { reader ->\n    reader.readLines().collect { line -> line.trim() }.findAll { line -> line }.collect { line -> line.toInteger() }\n}\ndef (minimum, maximum, capacity, dose) = values\ndef possible = (0..capacity.intdiv(dose)).any { doses ->\n    def milk = capacity - doses * dose\n    milk >= minimum && milk <= maximum\n}\nprintln(possible ? \"S\" : \"N\")\n"
+      },
+      {
+        "lang": "javascript",
+        "code": "const fs = require(\"fs\");\nconst [minimum, maximum, capacity, dose] = fs\n    .readFileSync(0, \"utf8\")\n    .trim()\n    .split(/\\s+/)\n    .map(Number);\nlet answer = \"N\";\nfor (let doses = 0; doses <= Math.floor(capacity / dose); doses++) {\n    const milk = capacity - doses * dose;\n    if (milk >= minimum && milk <= maximum) {\n        answer = \"S\";\n        break;\n    }\n}\nconsole.log(answer);\n"
+      }
+    ],
+    "subtasks": [
+      {
+        "name": "Exact milk volume is a dose multiple",
+        "points": 25,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "175\n175\n295\n40\n",
+            "expectedOutput": "S\n"
+          },
+          {
+            "input": "3 10 3\n",
+            "expectedOutput": "?\n"
+          }
+        ]
+      },
+      {
+        "name": "Only one dose count reaches the range",
+        "points": 30,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "78\n82\n200\n30\n",
+            "expectedOutput": "S\n"
+          },
+          {
+            "input": "3 5 10\n",
+            "expectedOutput": "?\n"
+          }
+        ]
+      },
+      {
+        "name": "No dose count lands in the range",
+        "points": 45,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "101\n109\n300\n40\n",
+            "expectedOutput": "N\n"
+          },
+          {
+            "input": "3 1 1\n",
+            "expectedOutput": "?\n"
+          }
+        ]
+      }
+    ],
+    "examples": []
+  },
+  {
+    "id": "obi2025-f1p2-grafico-de-barras",
+    "title": "Gráfico de Barras",
+    "year": 2025,
+    "modality": "Programming",
+    "level": "Level 2",
+    "phase": "Phase 1",
+    "sourcePdf": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_f1p2.pdf",
+    "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/",
+    "startPage": 10,
+    "endPage": 11,
+    "bigo": "ne2",
+    "recommentation": "O(N*H), quadratic in the worst case because N and every X_i are at most 100: H is the maximum height, and the output alone has H rows of N symbols. Build the rows from level H-1 down to 0, printing 1 when a column height is greater than the current level and 0 otherwise. Buffer the output instead of printing one character at a time.",
+    "exampleCodes": [
+      {
+        "lang": "python",
+        "code": "column_count = int(input())\nheights = list(map(int, input().split()))\ntop = max(heights)\nrows = []\nfor level in range(top - 1, -1, -1):\n    rows.append(\" \".join(\"1\" if height > level else \"0\" for height in heights))\nprint(\"\\n\".join(rows))\n"
+      },
+      {
+        "lang": "kotlin",
+        "code": "val columnCount = readln().trim().toInt()\nval heights = readln().trim().split(\" \").map { it.toInt() }\nval top = heights.maxOrNull()!!\nval output = StringBuilder()\nfor (level in top - 1 downTo 0) {\n    output.append(heights.joinToString(\" \") { height -> if (height > level) \"1\" else \"0\" })\n    output.append('\\n')\n}\nprint(output)\n"
+      },
+      {
+        "lang": "java",
+        "code": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int columns = sc.nextInt();\n        int[] heights = new int[columns];\n        int top = 0;\n        for (int i = 0; i < columns; i++) {\n            heights[i] = sc.nextInt();\n            top = Math.max(top, heights[i]);\n        }\n        StringBuilder output = new StringBuilder();\n        for (int level = top - 1; level >= 0; level--) {\n            for (int i = 0; i < columns; i++) {\n                if (i > 0) output.append(' ');\n                output.append(heights[i] > level ? '1' : '0');\n            }\n            output.append('\\n');\n        }\n        System.out.print(output);\n    }\n}\n"
+      },
+      {
+        "lang": "cpp",
+        "code": "#include <iostream>\n#include <vector>\n\nint main() {\n    int columns;\n    std::cin >> columns;\n    std::vector<int> heights(columns);\n    int top = 0;\n    for (int i = 0; i < columns; ++i) {\n        std::cin >> heights[i];\n        if (heights[i] > top) top = heights[i];\n    }\n    for (int level = top - 1; level >= 0; --level) {\n        for (int i = 0; i < columns; ++i) {\n            if (i > 0) std::cout << ' ';\n            std::cout << (heights[i] > level ? '1' : '0');\n        }\n        std::cout << '\\n';\n    }\n    return 0;\n}\n"
+      },
+      {
+        "lang": "c",
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int columns;\n    if (scanf(\"%d\", &columns) != 1) return 1;\n    int heights[100];\n    int top = 0;\n    for (int i = 0; i < columns; i++) {\n        if (scanf(\"%d\", &heights[i]) != 1) return 1;\n        if (heights[i] > top) top = heights[i];\n    }\n    for (int level = top - 1; level >= 0; level--) {\n        for (int i = 0; i < columns; i++) {\n            if (i > 0) putchar(' ');\n            putchar(heights[i] > level ? '1' : '0');\n        }\n        putchar('\\n');\n    }\n    return 0;\n}\n"
+      },
+      {
+        "lang": "csharp",
+        "code": "using System;\nusing System.Text;\n\nclass Program {\n    static void Main() {\n        int columns = int.Parse(Console.ReadLine());\n        string[] parts = Console.ReadLine().Split(' ');\n        int[] heights = new int[columns];\n        int top = 0;\n        for (int i = 0; i < columns; i++) {\n            heights[i] = int.Parse(parts[i]);\n            if (heights[i] > top) top = heights[i];\n        }\n        StringBuilder output = new StringBuilder();\n        for (int level = top - 1; level >= 0; level--) {\n            for (int i = 0; i < columns; i++) {\n                if (i > 0) output.Append(' ');\n                output.Append(heights[i] > level ? '1' : '0');\n            }\n            output.Append('\\n');\n        }\n        Console.Write(output);\n    }\n}\n"
+      },
+      {
+        "lang": "rust",
+        "code": "use std::io::{self, Read};\n\nfn main() {\n    let mut input = String::new();\n    io::stdin().read_to_string(&mut input).unwrap();\n    let mut values = input\n        .split_whitespace()\n        .map(|value| value.parse::<usize>().unwrap());\n    let columns = values.next().unwrap();\n    let heights: Vec<usize> = values.take(columns).collect();\n    let top = *heights.iter().max().unwrap();\n    let mut output = String::new();\n    for level in (0..top).rev() {\n        for (index, &height) in heights.iter().enumerate() {\n            if index > 0 {\n                output.push(' ');\n            }\n            output.push(if height > level { '1' } else { '0' });\n        }\n        output.push('\\n');\n    }\n    print!(\"{}\", output);\n}\n"
+      },
+      {
+        "lang": "go",
+        "code": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n)\n\nfunc main() {\n    reader := bufio.NewReader(os.Stdin)\n    var columns int\n    fmt.Fscan(reader, &columns)\n    heights := make([]int, columns)\n    top := 0\n    for i := range heights {\n        fmt.Fscan(reader, &heights[i])\n        if heights[i] > top {\n            top = heights[i]\n        }\n    }\n    writer := bufio.NewWriter(os.Stdout)\n    defer writer.Flush()\n    for level := top - 1; level >= 0; level-- {\n        for i, height := range heights {\n            if i > 0 {\n                fmt.Fprint(writer, \" \")\n            }\n            if height > level {\n                fmt.Fprint(writer, \"1\")\n            } else {\n                fmt.Fprint(writer, \"0\")\n            }\n        }\n        fmt.Fprintln(writer)\n    }\n}\n"
+      },
+      {
+        "lang": "groovy",
+        "code": "def tokens = System.in.withReader { reader ->\n    reader.readLines()*.trim().findAll { line -> line }.join(\" \").split(\" \")\n}\ndef columns = tokens[0].toInteger()\ndef heights = tokens[1..columns].collect { token -> token.toInteger() }\ndef top = heights.max()\ndef rows = (top - 1..0).collect { level ->\n    heights.collect { height -> height > level ? \"1\" : \"0\" }.join(\" \")\n}\nprintln rows.join(\"\\n\")\n"
+      },
+      {
+        "lang": "javascript",
+        "code": "const fs = require(\"fs\");\nconst data = fs.readFileSync(0, \"utf8\").trim().split(/\\s+/).map(Number);\nconst columns = data[0];\nconst heights = data.slice(1, 1 + columns);\nconst top = Math.max(...heights);\nconst rows = [];\nfor (let level = top - 1; level >= 0; level--) {\n    rows.push(heights.map((height) => (height > level ? \"1\" : \"0\")).join(\" \"));\n}\nconsole.log(rows.join(\"\\n\"));\n"
+      }
+    ],
+    "subtasks": [
+      {
+        "name": "Two-level chart with empty columns",
+        "points": 30,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "6\n0 2 1 2 0 2\n",
+            "expectedOutput": "0 1 0 1 0 1\n0 1 1 1 0 1\n"
+          },
+          {
+            "input": "5 3\n",
+            "expectedOutput": "?\n"
+          }
+        ]
+      },
+      {
+        "name": "Staircase of four rising heights",
+        "points": 40,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "4\n1 2 3 4\n",
+            "expectedOutput": "0 0 0 1\n0 0 1 1\n0 1 1 1\n1 1 1 1\n"
+          },
+          {
+            "input": "4 2\n",
+            "expectedOutput": "?\n"
+          }
+        ]
+      },
+      {
+        "name": "Single tall column between empty ones",
+        "points": 30,
+        "fictional": true,
+        "cases": [
+          {
+            "input": "3\n0 3 0\n",
+            "expectedOutput": "0 1 0\n0 1 0\n0 1 0\n"
+          },
+          {
+            "input": "1 5\n",
+            "expectedOutput": "?\n"
+          }
+        ]
+      }
+    ],
+    "examples": []
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "year": 2022,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/provas/ProvaOBI2022_f3p1.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2022/fase3/programacao/",
+  "slug": "ProvaOBI2022_f3p1",
+  "pageCount": 9,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Restaurante de pizza",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Carro elétrico",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Dígitos",
+      "startPage": 7,
+      "endPage": 7
+    },
+    {
+      "title": "Pilhas de moedas",
+      "startPage": 8,
+      "endPage": 9
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

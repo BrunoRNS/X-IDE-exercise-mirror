@@ -1,0 +1,34 @@
+{
+  "year": 2025,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_f1ps.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/fase1/programacao/",
+  "slug": "ProvaOBI2025_f1ps",
+  "pageCount": 11,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Festa Junina",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Cafeteria",
+      "startPage": 5,
+      "endPage": 7
+    },
+    {
+      "title": "Fila",
+      "startPage": 8,
+      "endPage": 9
+    },
+    {
+      "title": "Gráfico de Barras",
+      "startPage": 10,
+      "endPage": 11
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

@@ -1,0 +1,50 @@
+{
+  "year": 2025,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_f3i1.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/fase3/iniciacao/",
+  "slug": "ProvaOBI2025_f3i1",
+  "pageCount": 11,
+  "layout": "multiple-choice-questao",
+  "questionCount": 40,
+  "questionPages": [
+    {
+      "page": 3,
+      "count": 6
+    },
+    {
+      "page": 4,
+      "count": 4
+    },
+    {
+      "page": 5,
+      "count": 3
+    },
+    {
+      "page": 6,
+      "count": 4
+    },
+    {
+      "page": 7,
+      "count": 6
+    },
+    {
+      "page": 8,
+      "count": 5
+    },
+    {
+      "page": 9,
+      "count": 5
+    },
+    {
+      "page": 10,
+      "count": 5
+    },
+    {
+      "page": 11,
+      "count": 2
+    }
+  ],
+  "convertible": false,
+  "status": "scanned"
+}

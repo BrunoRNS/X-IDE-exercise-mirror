@@ -1,0 +1,21 @@
+{
+  "year": 2020,
+  "totalSources": 43,
+  "scanned": 42,
+  "errors": 0,
+  "programmingBooklets": 15,
+  "multipleChoiceBooklets": 15,
+  "unknownLayout": 12,
+  "tasksDetected": 55,
+  "multipleChoiceQuestions": 303,
+  "rangeCheckProblems": [],
+  "failedUrls": [],
+  "notScanned": 0,
+  "ignored": 1,
+  "ignoredUrls": [
+    {
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/provas/ProvaOBI2020_f3pu.pdf",
+      "reason": "404 source unavailable on OBI server"
+    }
+  ]
+}

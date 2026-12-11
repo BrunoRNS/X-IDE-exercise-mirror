@@ -1,0 +1,14 @@
+{
+  "year": 2025,
+  "totalSources": 33,
+  "scanned": 33,
+  "errors": 0,
+  "programmingBooklets": 15,
+  "multipleChoiceBooklets": 9,
+  "unknownLayout": 9,
+  "tasksDetected": 60,
+  "multipleChoiceQuestions": 225,
+  "rangeCheckProblems": [],
+  "failedUrls": [],
+  "notScanned": 0
+}

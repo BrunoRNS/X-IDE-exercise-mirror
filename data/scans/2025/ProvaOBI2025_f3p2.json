@@ -1,0 +1,39 @@
+{
+  "year": 2025,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_f3p2.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/fase3/programacao/",
+  "slug": "ProvaOBI2025_f3p2",
+  "pageCount": 16,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Escadaria",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Hidrovias e Rodovias",
+      "startPage": 5,
+      "endPage": 8
+    },
+    {
+      "title": "Harmonia Nasal",
+      "startPage": 9,
+      "endPage": 11
+    },
+    {
+      "title": "Forja de ORicalco",
+      "startPage": 12,
+      "endPage": 14
+    },
+    {
+      "title": "Energia",
+      "startPage": 15,
+      "endPage": 16
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

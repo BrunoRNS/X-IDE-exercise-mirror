@@ -1,0 +1,39 @@
+{
+  "year": 2022,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/provas/ProvaOBI2022_f3ps.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2022/fase3/programacao/",
+  "slug": "ProvaOBI2022_f3ps",
+  "pageCount": 11,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Caravana",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Dígitos",
+      "startPage": 5,
+      "endPage": 5
+    },
+    {
+      "title": "Quadrado",
+      "startPage": 6,
+      "endPage": 7
+    },
+    {
+      "title": "Dona Minhoca",
+      "startPage": 8,
+      "endPage": 9
+    },
+    {
+      "title": "Construção de Rodovia",
+      "startPage": 10,
+      "endPage": 11
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

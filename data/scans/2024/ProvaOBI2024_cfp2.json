@@ -1,0 +1,39 @@
+{
+  "year": 2024,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/provas/ProvaOBI2024_cfp2.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2024/cfobi/programacao/cadernos/",
+  "slug": "ProvaOBI2024_cfp2",
+  "pageCount": 14,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Bibi e a árvore",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Mistura de Poções",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Tabuleiro",
+      "startPage": 7,
+      "endPage": 8
+    },
+    {
+      "title": "Christina e os bombons",
+      "startPage": 9,
+      "endPage": 11
+    },
+    {
+      "title": "Estradas em Nlogônia",
+      "startPage": 12,
+      "endPage": 14
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

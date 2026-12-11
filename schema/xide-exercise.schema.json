@@ -1,0 +1,341 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/BrunoRNS/X-IDE-exercise-mirror/schema/xide-exercise.schema.json",
+  "title": "X-IDE exercise archive metadata",
+  "description": "UTF-8 JSON stored in the ZIP comment of a .xide study package. The archive contains exactly one entry, statement.pdf. All human-readable text is English. There is no balloon color and no notices block; each subtask carries its own input/output tests.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "formatVersion",
+    "generator",
+    "xide",
+    "problem",
+    "statement",
+    "source",
+    "licenses",
+    "project"
+  ],
+  "properties": {
+    "format": {
+      "const": "xide-exercise-archive"
+    },
+    "formatVersion": {
+      "const": "1.0.0"
+    },
+    "generator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "version"
+      ],
+      "properties": {
+        "name": {
+          "const": "X-IDE Exercise Mirror"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        }
+      }
+    },
+    "xide": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "reference"
+      ],
+      "properties": {
+        "repository": {
+          "const": "https://github.com/BrunoRNS/X-IDE"
+        },
+        "reference": {
+          "const": "develop"
+        }
+      }
+    },
+    "problem": {
+      "type": "object",
+      "description": "The X-IDE problem fields used by develop, minus the balloon color, plus one solution example per language.",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "bigo",
+        "recommentation",
+        "exampleCodes",
+        "examples",
+        "limits",
+        "pdf"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "bigo": {
+          "enum": [
+            "n1",
+            "logn",
+            "n",
+            "nlogn",
+            "ne2",
+            "ne3"
+          ],
+          "description": "Minimum expected complexity, using X-IDE's stored values."
+        },
+        "recommentation": {
+          "type": "string",
+          "minLength": 1,
+          "description": "English, problem-specific recommendation for the learner/AI. The key keeps X-IDE's spelling on purpose."
+        },
+        "exampleCodes": {
+          "type": "array",
+          "minItems": 10,
+          "maxItems": 10,
+          "description": "Exactly one project-authored solution example per X-IDE language (10, including C#), in canonical language order. Kotlin is a .kts script (no fun main); C# uses Mono with a class Program.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "lang",
+              "code"
+            ],
+            "properties": {
+              "lang": {
+                "enum": [
+                  "python",
+                  "kotlin",
+                  "java",
+                  "cpp",
+                  "c",
+                  "csharp",
+                  "rust",
+                  "go",
+                  "groovy",
+                  "javascript"
+                ]
+              },
+              "code": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "examples": {
+          "type": "array",
+          "description": "Input/output pairs kept in X-IDE's ExampleIO shape. Leave empty until the source and rights of each example are reviewed.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "input",
+              "output"
+            ],
+            "properties": {
+              "input": {
+                "type": "string"
+              },
+              "output": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "limits": {
+          "type": "array",
+          "minItems": 10,
+          "maxItems": 10,
+          "description": "The maximum execution time (timeMax) per language, in integer milliseconds, in canonical order, for all 10 X-IDE languages.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "lang",
+              "timeMs"
+            ],
+            "properties": {
+              "lang": {
+                "enum": [
+                  "python",
+                  "kotlin",
+                  "java",
+                  "cpp",
+                  "c",
+                  "csharp",
+                  "rust",
+                  "go",
+                  "groovy",
+                  "javascript"
+                ]
+              },
+              "timeMs": {
+                "type": "integer",
+                "minimum": 1000,
+                "maximum": 60000,
+                "multipleOf": 100
+              }
+            }
+          }
+        },
+        "pdf": {
+          "const": "statement.pdf"
+        }
+      }
+    },
+    "statement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sha256",
+        "pageCount",
+        "sourcePages"
+      ],
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "pageCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sourcePages": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "start",
+            "end"
+          ],
+          "properties": {
+            "start": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "end": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "creator",
+        "pdfUrl",
+        "pageUrl"
+      ],
+      "properties": {
+        "creator": {
+          "const": "Brazilian Olympiad in Informatics (OBI)"
+        },
+        "pdfUrl": {
+          "type": "string",
+          "pattern": "^https://olimpiada\\.ic\\.unicamp\\.br/"
+        },
+        "pageUrl": {
+          "type": "string",
+          "pattern": "^https://olimpiada\\.ic\\.unicamp\\.br/"
+        }
+      }
+    },
+    "licenses": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "statement",
+        "examples",
+        "subtasks",
+        "aiInstructions"
+      ],
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "examples": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtasks": {
+          "const": "MIT"
+        },
+        "aiInstructions": {
+          "const": "MIT"
+        }
+      }
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "aiInstructions",
+        "subtasks"
+      ],
+      "properties": {
+        "aiInstructions": {
+          "type": "string",
+          "minLength": 1,
+          "description": "English instructions for the AI tutor. May be overridden per exercise, but must stay English."
+        },
+        "subtasks": {
+          "type": "array",
+          "minItems": 3,
+          "description": "Exercise-specific subtasks with concrete input/output tests. Minimum 3 subtasks (recommended 5). Points must sum to 100. Project-authored scaffolding, never official OBI tests.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "points",
+              "fictional",
+              "cases"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "points": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100
+              },
+              "fictional": {
+                "const": true
+              },
+              "cases": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "input",
+                    "expectedOutput"
+                  ],
+                  "properties": {
+                    "input": {
+                      "type": "string"
+                    },
+                    "expectedOutput": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                },
+                "description": "Input/output tests for this subtask. Minimum 2 cases (recommended 6)."
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

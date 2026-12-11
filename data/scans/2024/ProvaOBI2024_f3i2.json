@@ -1,0 +1,58 @@
+{
+  "year": 2024,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/provas/ProvaOBI2024_f3i2.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2024/fase3/iniciacao/cadernos/",
+  "slug": "ProvaOBI2024_f3i2",
+  "pageCount": 13,
+  "layout": "multiple-choice-questao",
+  "questionCount": 50,
+  "questionPages": [
+    {
+      "page": 3,
+      "count": 2
+    },
+    {
+      "page": 4,
+      "count": 4
+    },
+    {
+      "page": 5,
+      "count": 4
+    },
+    {
+      "page": 6,
+      "count": 4
+    },
+    {
+      "page": 7,
+      "count": 4
+    },
+    {
+      "page": 8,
+      "count": 4
+    },
+    {
+      "page": 9,
+      "count": 4
+    },
+    {
+      "page": 10,
+      "count": 5
+    },
+    {
+      "page": 11,
+      "count": 6
+    },
+    {
+      "page": 12,
+      "count": 6
+    },
+    {
+      "page": 13,
+      "count": 7
+    }
+  ],
+  "convertible": false,
+  "status": "scanned"
+}

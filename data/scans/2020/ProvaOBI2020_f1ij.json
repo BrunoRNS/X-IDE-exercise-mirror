@@ -1,0 +1,34 @@
+{
+  "year": 2020,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/provas/ProvaOBI2020_f1ij.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2020/fase1/iniciacao-a/",
+  "slug": "ProvaOBI2020_f1ij",
+  "pageCount": 7,
+  "layout": "multiple-choice-questao",
+  "questionCount": 15,
+  "questionPages": [
+    {
+      "page": 3,
+      "count": 1
+    },
+    {
+      "page": 4,
+      "count": 3
+    },
+    {
+      "page": 5,
+      "count": 4
+    },
+    {
+      "page": 6,
+      "count": 3
+    },
+    {
+      "page": 7,
+      "count": 4
+    }
+  ],
+  "convertible": false,
+  "status": "scanned"
+}

@@ -1,0 +1,10 @@
+{
+  "year": 2020,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/provas/ProvaOBI2020_f3pu.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2020/fase3/programacao/",
+  "slug": "ProvaOBI2020_f3pu",
+  "status": "ignored",
+  "error": "404 Client Error: Not Found for url: https://olimpiada.ic.unicamp.br/static/extras/obi2020/provas/ProvaOBI2020_f3pu.pdf",
+  "ignoredReason": "Source returned 404 on the OBI server; skipped."
+}

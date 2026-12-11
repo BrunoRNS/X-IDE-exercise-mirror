@@ -1,0 +1,29 @@
+{
+  "year": 2025,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_f1p1.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/fase1/programacao/",
+  "slug": "ProvaOBI2025_f1p1",
+  "pageCount": 8,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Pizzaria",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Café com Leite",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Fila",
+      "startPage": 7,
+      "endPage": 8
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

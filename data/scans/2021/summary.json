@@ -1,0 +1,14 @@
+{
+  "year": 2021,
+  "totalSources": 34,
+  "scanned": 34,
+  "errors": 0,
+  "programmingBooklets": 16,
+  "multipleChoiceBooklets": 9,
+  "unknownLayout": 9,
+  "tasksDetected": 64,
+  "multipleChoiceQuestions": 215,
+  "rangeCheckProblems": [],
+  "failedUrls": [],
+  "notScanned": 0
+}

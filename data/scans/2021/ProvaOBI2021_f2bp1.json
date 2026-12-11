@@ -1,0 +1,34 @@
+{
+  "year": 2021,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/provas/ProvaOBI2021_f2bp1.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2021/fase2/programacaob/",
+  "slug": "ProvaOBI2021_f2bp1",
+  "pageCount": 9,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Recorde",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Potência",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Cálculo rápido",
+      "startPage": 7,
+      "endPage": 7
+    },
+    {
+      "title": "Lista palíndroma",
+      "startPage": 8,
+      "endPage": 9
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

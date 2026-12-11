@@ -1,0 +1,50 @@
+{
+  "year": 2022,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/provas/ProvaOBI2022_f3i1.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2022/fase3/iniciacao/",
+  "slug": "ProvaOBI2022_f3i1",
+  "pageCount": 11,
+  "layout": "multiple-choice-questao",
+  "questionCount": 40,
+  "questionPages": [
+    {
+      "page": 3,
+      "count": 2
+    },
+    {
+      "page": 4,
+      "count": 2
+    },
+    {
+      "page": 5,
+      "count": 4
+    },
+    {
+      "page": 6,
+      "count": 4
+    },
+    {
+      "page": 7,
+      "count": 6
+    },
+    {
+      "page": 8,
+      "count": 6
+    },
+    {
+      "page": 9,
+      "count": 6
+    },
+    {
+      "page": 10,
+      "count": 5
+    },
+    {
+      "page": 11,
+      "count": 5
+    }
+  ],
+  "convertible": false,
+  "status": "scanned"
+}

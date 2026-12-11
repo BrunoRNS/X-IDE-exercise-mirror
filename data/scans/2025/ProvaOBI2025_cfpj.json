@@ -1,0 +1,34 @@
+{
+  "year": 2025,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/provas/ProvaOBI2025_cfpj.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2025/cfobi/programacao/cadernos/",
+  "slug": "ProvaOBI2025_cfpj",
+  "pageCount": 10,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Unicórnio",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Copa do Mundo",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Revezamento",
+      "startPage": 7,
+      "endPage": 8
+    },
+    {
+      "title": "Campeonato de Xadrez",
+      "startPage": 9,
+      "endPage": 10
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

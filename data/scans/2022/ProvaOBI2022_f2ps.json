@@ -1,0 +1,34 @@
+{
+  "year": 2022,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/provas/ProvaOBI2022_f2ps.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2022/fase2/programacao/",
+  "slug": "ProvaOBI2022_f2ps",
+  "pageCount": 9,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Tanque de combustível",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Pirâmide",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Subcadeias",
+      "startPage": 7,
+      "endPage": 7
+    },
+    {
+      "title": "Viagem",
+      "startPage": 8,
+      "endPage": 9
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

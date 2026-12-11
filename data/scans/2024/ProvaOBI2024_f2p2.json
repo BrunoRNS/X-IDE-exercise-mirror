@@ -1,0 +1,34 @@
+{
+  "year": 2024,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/provas/ProvaOBI2024_f2p2.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2024/fase2/programacao/cadernos/",
+  "slug": "ProvaOBI2024_f2p2",
+  "pageCount": 11,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Cubo Preto",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Alfabeto Alienígena",
+      "startPage": 5,
+      "endPage": 6
+    },
+    {
+      "title": "Concatena Dígitos",
+      "startPage": 7,
+      "endPage": 8
+    },
+    {
+      "title": "Jogo do Poder",
+      "startPage": 9,
+      "endPage": 11
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

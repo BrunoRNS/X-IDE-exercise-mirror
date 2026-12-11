@@ -1,0 +1,34 @@
+{
+  "year": 2024,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/provas/ProvaOBI2024_cfp1.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2024/cfobi/programacao/cadernos/",
+  "slug": "ProvaOBI2024_cfp1",
+  "pageCount": 15,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Bibi e a árvore",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Fefe e o jogos dos monstrinhos",
+      "startPage": 5,
+      "endPage": 7
+    },
+    {
+      "title": "Mistura de Poções",
+      "startPage": 8,
+      "endPage": 9
+    },
+    {
+      "title": "Fábrica de Tesouras",
+      "startPage": 10,
+      "endPage": 15
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

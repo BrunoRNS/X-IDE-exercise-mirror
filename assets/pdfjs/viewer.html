@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visualizador de enunciado • X-IDE</title>
+  <link rel="icon" href="../img/xide-logo.png">
+  <link rel="stylesheet" href="../css/pdf-viewer.css">
+</head>
+<body>
+  <header class="pdf-toolbar">
+    <div class="pdf-group">
+      <button id="prev-page" type="button" aria-label="Página anterior" title="Página anterior">‹</button>
+      <span id="page-info" role="status" aria-live="polite">Carregando…</span>
+      <button id="next-page" type="button" aria-label="Próxima página" title="Próxima página">›</button>
+    </div>
+    <div class="pdf-group">
+      <button id="zoom-out" type="button" aria-label="Diminuir zoom" title="Diminuir zoom">−</button>
+      <span id="zoom-label">100%</span>
+      <button id="zoom-in" type="button" aria-label="Aumentar zoom" title="Aumentar zoom">+</button>
+      <a id="open-pdf" href="#" target="_blank" rel="noopener" hidden>Abrir PDF ↗</a>
+    </div>
+  </header>
+  <main class="pdf-stage" tabindex="0" aria-label="Área do enunciado">
+    <p id="pdf-status" role="status">Carregando enunciado…</p>
+    <canvas id="pdf-canvas" role="img" aria-label="Página do enunciado" hidden></canvas>
+  </main>
+  <script type="module" src="../js/pdf-viewer.js"></script>
+</body>
+</html>

@@ -1,0 +1,427 @@
+{
+  "scope": {
+    "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "note": "OBI 2020-2025 only; other years planned for future versions. 404 source URLs on the OBI server are ignored."
+  },
+  "totals": {
+    "pdfs": 201,
+    "scanned": 200,
+    "errors": 0,
+    "ignored": 1,
+    "programmingBooklets": 89,
+    "multipleChoiceBooklets": 57,
+    "unknownLayout": 54,
+    "tasksDetected": 346,
+    "multipleChoiceQuestions": 1348,
+    "rangeCheckProblems": [],
+    "failedUrls": [],
+    "ignoredUrls": [
+      {
+        "year": 2020,
+        "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/provas/ProvaOBI2020_f3pu.pdf",
+        "reason": "404 source unavailable on OBI server"
+      }
+    ]
+  },
+  "perYear": [
+    {
+      "year": 2020,
+      "totalSources": 43,
+      "scanned": 42,
+      "programmingBooklets": 15,
+      "tasksDetected": 55,
+      "multipleChoiceBooklets": 15,
+      "unknownLayout": 12,
+      "errors": 0,
+      "ignored": 1
+    },
+    {
+      "year": 2021,
+      "totalSources": 34,
+      "scanned": 34,
+      "programmingBooklets": 16,
+      "tasksDetected": 64,
+      "multipleChoiceBooklets": 9,
+      "unknownLayout": 9,
+      "errors": 0,
+      "ignored": 0
+    },
+    {
+      "year": 2022,
+      "totalSources": 30,
+      "scanned": 30,
+      "programmingBooklets": 12,
+      "tasksDetected": 46,
+      "multipleChoiceBooklets": 9,
+      "unknownLayout": 9,
+      "errors": 0,
+      "ignored": 0
+    },
+    {
+      "year": 2023,
+      "totalSources": 27,
+      "scanned": 27,
+      "programmingBooklets": 15,
+      "tasksDetected": 57,
+      "multipleChoiceBooklets": 6,
+      "unknownLayout": 6,
+      "errors": 0,
+      "ignored": 0
+    },
+    {
+      "year": 2024,
+      "totalSources": 34,
+      "scanned": 34,
+      "programmingBooklets": 16,
+      "tasksDetected": 64,
+      "multipleChoiceBooklets": 9,
+      "unknownLayout": 9,
+      "errors": 0,
+      "ignored": 0
+    },
+    {
+      "year": 2025,
+      "totalSources": 33,
+      "scanned": 33,
+      "programmingBooklets": 15,
+      "tasksDetected": 60,
+      "multipleChoiceBooklets": 9,
+      "unknownLayout": 9,
+      "errors": 0,
+      "ignored": 0
+    }
+  ],
+  "unknownLayoutPdfs": [
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f1i1-b",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f1i1-b.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f1i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f1i1.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f1i2-b",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f1i2-b.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f1i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f1i2.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f1ij-b",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f1ij-b.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f1ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f1ij.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f2i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f2i1.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f2i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f2i2.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f2ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f2ij.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f3i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f3i1.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f3i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f3i2.pdf"
+    },
+    {
+      "year": 2020,
+      "slug": "GabaritoOBI2020_f3ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2020/gabaritos/GabaritoOBI2020_f3ij.pdf"
+    },
+    {
+      "year": 2021,
+      "slug": "GabaritoOBI2021_f1i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/gabaritos/GabaritoOBI2021_f1i1.pdf"
+    },
+    {
+      "year": 2021,
+      "slug": "GabaritoOBI2021_f1i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/gabaritos/GabaritoOBI2021_f1i2.pdf"
+    },
+    {
+      "year": 2021,
+      "slug": "GabaritoOBI2021_f1ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/gabaritos/GabaritoOBI2021_f1ij.pdf"
+    },
+    {
+      "year": 2021,
+      "slug": "GabaritoOBI2021_f2i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/gabaritos/GabaritoOBI2021_f2i1.pdf"
+    },
+    {
+      "year": 2021,
+      "slug": "GabaritoOBI2021_f2i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/gabaritos/GabaritoOBI2021_f2i2.pdf"
+    },
+    {
+      "year": 2021,
+      "slug": "GabaritoOBI2021_f2ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/gabaritos/GabaritoOBI2021_f2ij.pdf"
+    },
+    {
+      "year": 2021,
+      "slug": "GabaritoOBI2021_f3i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/gabaritos/GabaritoOBI2021_f3i1.pdf"
+    },
+    {
+      "year": 2021,
+      "slug": "GabaritoOBI2021_f3i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/gabaritos/GabaritoOBI2021_f3i2.pdf"
+    },
+    {
+      "year": 2021,
+      "slug": "GabaritoOBI2021_f3ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2021/gabaritos/GabaritoOBI2021_f3ij.pdf"
+    },
+    {
+      "year": 2022,
+      "slug": "GabaritoOBI2022_f1i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/gabaritos/GabaritoOBI2022_f1i1.pdf"
+    },
+    {
+      "year": 2022,
+      "slug": "GabaritoOBI2022_f1i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/gabaritos/GabaritoOBI2022_f1i2.pdf"
+    },
+    {
+      "year": 2022,
+      "slug": "GabaritoOBI2022_f1ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/gabaritos/GabaritoOBI2022_f1ij.pdf"
+    },
+    {
+      "year": 2022,
+      "slug": "GabaritoOBI2022_f2i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/gabaritos/GabaritoOBI2022_f2i1.pdf"
+    },
+    {
+      "year": 2022,
+      "slug": "GabaritoOBI2022_f2i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/gabaritos/GabaritoOBI2022_f2i2.pdf"
+    },
+    {
+      "year": 2022,
+      "slug": "GabaritoOBI2022_f2ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/gabaritos/GabaritoOBI2022_f2ij.pdf"
+    },
+    {
+      "year": 2022,
+      "slug": "GabaritoOBI2022_f3i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/gabaritos/GabaritoOBI2022_f3i1.pdf"
+    },
+    {
+      "year": 2022,
+      "slug": "GabaritoOBI2022_f3i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/gabaritos/GabaritoOBI2022_f3i2.pdf"
+    },
+    {
+      "year": 2022,
+      "slug": "GabaritoOBI2022_f3ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2022/gabaritos/GabaritoOBI2022_f3ij.pdf"
+    },
+    {
+      "year": 2023,
+      "slug": "GabaritoOBI2023_f1i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2023/gabaritos/GabaritoOBI2023_f1i1.pdf"
+    },
+    {
+      "year": 2023,
+      "slug": "GabaritoOBI2023_f1i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2023/gabaritos/GabaritoOBI2023_f1i2.pdf"
+    },
+    {
+      "year": 2023,
+      "slug": "GabaritoOBI2023_f1ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2023/gabaritos/GabaritoOBI2023_f1ij.pdf"
+    },
+    {
+      "year": 2023,
+      "slug": "GabaritoOBI2023_f3i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2023/gabaritos/GabaritoOBI2023_f3i1.pdf"
+    },
+    {
+      "year": 2023,
+      "slug": "GabaritoOBI2023_f3i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2023/gabaritos/GabaritoOBI2023_f3i2.pdf"
+    },
+    {
+      "year": 2023,
+      "slug": "GabaritoOBI2023_f3ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2023/gabaritos/GabaritoOBI2023_f3ij.pdf"
+    },
+    {
+      "year": 2024,
+      "slug": "GabaritoOBI2024_f1i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/gabaritos/GabaritoOBI2024_f1i1.pdf"
+    },
+    {
+      "year": 2024,
+      "slug": "GabaritoOBI2024_f1i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/gabaritos/GabaritoOBI2024_f1i2.pdf"
+    },
+    {
+      "year": 2024,
+      "slug": "GabaritoOBI2024_f1ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/gabaritos/GabaritoOBI2024_f1ij.pdf"
+    },
+    {
+      "year": 2024,
+      "slug": "GabaritoOBI2024_f2i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/gabaritos/GabaritoOBI2024_f2i1.pdf"
+    },
+    {
+      "year": 2024,
+      "slug": "GabaritoOBI2024_f2i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/gabaritos/GabaritoOBI2024_f2i2.pdf"
+    },
+    {
+      "year": 2024,
+      "slug": "GabaritoOBI2024_f2ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/gabaritos/GabaritoOBI2024_f2ij.pdf"
+    },
+    {
+      "year": 2024,
+      "slug": "GabaritoOBI2024_f3i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/gabaritos/GabaritoOBI2024_f3i1.pdf"
+    },
+    {
+      "year": 2024,
+      "slug": "GabaritoOBI2024_f3i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/gabaritos/GabaritoOBI2024_f3i2.pdf"
+    },
+    {
+      "year": 2024,
+      "slug": "GabaritoOBI2024_f3ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2024/gabaritos/GabaritoOBI2024_f3ij.pdf"
+    },
+    {
+      "year": 2025,
+      "slug": "GabaritoOBI2025_f1i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/gabaritos/GabaritoOBI2025_f1i1.pdf"
+    },
+    {
+      "year": 2025,
+      "slug": "GabaritoOBI2025_f1i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/gabaritos/GabaritoOBI2025_f1i2.pdf"
+    },
+    {
+      "year": 2025,
+      "slug": "GabaritoOBI2025_f1ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/gabaritos/GabaritoOBI2025_f1ij.pdf"
+    },
+    {
+      "year": 2025,
+      "slug": "GabaritoOBI2025_f2i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/gabaritos/GabaritoOBI2025_f2i1.pdf"
+    },
+    {
+      "year": 2025,
+      "slug": "GabaritoOBI2025_f2i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/gabaritos/GabaritoOBI2025_f2i2.pdf"
+    },
+    {
+      "year": 2025,
+      "slug": "GabaritoOBI2025_f2ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/gabaritos/GabaritoOBI2025_f2ij.pdf"
+    },
+    {
+      "year": 2025,
+      "slug": "GabaritoOBI2025_f3i1",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/gabaritos/GabaritoOBI2025_f3i1.pdf"
+    },
+    {
+      "year": 2025,
+      "slug": "GabaritoOBI2025_f3i2",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/gabaritos/GabaritoOBI2025_f3i2.pdf"
+    },
+    {
+      "year": 2025,
+      "slug": "GabaritoOBI2025_f3ij",
+      "label": "Gabarito",
+      "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2025/gabaritos/GabaritoOBI2025_f3ij.pdf"
+    }
+  ]
+}

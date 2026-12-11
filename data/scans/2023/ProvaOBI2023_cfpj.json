@@ -1,0 +1,34 @@
+{
+  "year": 2023,
+  "label": "Caderno de tarefas da prova",
+  "url": "https://olimpiada.ic.unicamp.br/static/extras/obi2023/provas/ProvaOBI2023_cfpj.pdf",
+  "sourcePage": "https://olimpiada.ic.unicamp.br/passadas/OBI2023/cfobi/programacao/cadernos/",
+  "slug": "ProvaOBI2023_cfpj",
+  "pageCount": 9,
+  "layout": "programming-nome-arquivo",
+  "tasks": [
+    {
+      "title": "Conversa dos Pinguins",
+      "startPage": 3,
+      "endPage": 4
+    },
+    {
+      "title": "Estante de Livros",
+      "startPage": 5,
+      "endPage": 5
+    },
+    {
+      "title": "Suco Radioativo",
+      "startPage": 6,
+      "endPage": 7
+    },
+    {
+      "title": "A Grande Casquinha",
+      "startPage": 8,
+      "endPage": 9
+    }
+  ],
+  "convertible": true,
+  "rangeChecks": [],
+  "status": "scanned"
+}

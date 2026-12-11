@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo comunitário de exercícios da OBI preparado para o ecossistema X-IDE.">
+  <title>Exercícios OBI • X-IDE</title>
+  <link rel="icon" href="assets/img/xide-logo.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/catalog.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="X-IDE Exercícios"><img src="assets/img/xide-logo.png" alt="X-IDE"><span>Exercícios</span></a>
+    <nav aria-label="Navegação principal"><a href="#catalogo">Catálogo</a><a href="https://github.com/BrunoRNS/X-IDE" target="_blank" rel="noopener">Sobre a X-IDE ↗</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">BIBLIOTECA COMUNITÁRIA · X-IDE</p><h1>Encontre seu próximo<br> desafio.</h1><p>Enunciados da OBI organizados para estudar e usar com a X-IDE.</p></div>
+      <div class="searchbox"><label for="search">Pesquisar exercícios</label><div class="searchrow"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Nome, ano, fase, modalidade ou nível…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div><small id="count" aria-live="polite">Carregando catálogo…</small></div>
+    </section>
+    <section class="notice" aria-label="Informações de autoria"><strong>Autoria e direitos</strong><p>Os enunciados e PDFs são de autoria e titularidade da Olimpíada Brasileira de Informática (OBI) e das instituições responsáveis. Este projeto independente não é afiliado à OBI nem reivindica autoria ou direitos sobre esse conteúdo. Ele facilita a organização e o uso no ecossistema X-IDE. Consulte a fonte oficial de cada exercício. Exemplos, instruções para IA e subtarefas deste projeto são conteúdo original sob licença MIT.</p><a href="https://olimpiada.ic.unicamp.br/passadas/" target="_blank" rel="noopener">Visitar OBI · Anos anteriores ↗</a></section>
+    <section class="filters" id="catalogo"><div><h2>Exercícios</h2><p>Pacotes prontos para baixar ou abrir no visualizador.</p></div><div class="filter-controls"><label class="sr-only" for="year">Filtrar por ano</label><select id="year"><option value="">Todos os anos</option></select><label class="sr-only" for="level">Filtrar por nível</label><select id="level"><option value="">Todos os níveis</option></select><label class="sr-only" for="modality">Filtrar por modalidade</label><select id="modality"><option value="">Todas as modalidades</option></select></div></section>
+    <section id="results" class="grid" aria-label="Resultados da pesquisa"></section>
+    <section id="empty" class="empty" hidden><span>⌕</span><h3>Nenhum exercício encontrado</h3><p>Tente outro termo ou remova os filtros.</p></section>
+    <section class="how"><div><span class="step">01</span><h3>Baixe o pacote</h3><p>O arquivo <code>.xide</code> é um ZIP com um PDF e metadados JSON no comentário ZIP.</p></div><div><span class="step">02</span><h3>Confira a integridade</h3><p>Use o arquivo <code>.sha256</code> para conferir o pacote baixado.</p></div><div><span class="step">03</span><h3>Abra o enunciado</h3><p>Visualize aqui com PDF.js ou extraia o PDF para usar seu leitor preferido.</p></div></section>
+  </main>
+  <footer><span>Projeto independente para o ecossistema X-IDE.</span><a href="https://github.com/BrunoRNS/X-IDE-exercise-mirror">Código-fonte</a><a href="LICENSE">Licença do site (CC BY-ND 4.0)</a></footer>
+  <dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><div><strong id="viewer-title">Visualizar enunciado</strong><small>Fonte e titularidade: OBI · PDF do enunciado</small></div><button id="close-viewer" type="button" aria-label="Fechar visualizador">×</button></div><iframe id="pdf-frame" title="Visualizador de PDF.js" src="about:blank"></iframe><div class="viewer-foot"><a id="source-pdf" href="#" target="_blank" rel="noopener">Abrir PDF em nova aba ↗</a><span>O visualizador usa o Mozilla PDF.js, servido por este site.</span></div></dialog>
+</body>
+</html>
