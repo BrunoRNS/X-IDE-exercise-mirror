@@ -1536,3 +1536,101 @@ Status: done
   `xide-ogro-*`/`infra-mysql-1` containers are still up.
 
 Status: done
+
+## 2026-12-11 03:53 UTC
+
+### detectors
+cannot be represented as single-exercise page ranges and need human cropping;
+mid-page task starts are rejected; pre-2011 font encodings can mangle accents;
+trailing answer-key/blank pages are not auto-trimmed; year/phase/level and visual
+boundaries still need human confirmation.
+
+Status: done
+
+### discovery
+  `https://olimpiada.ic.unicamp.br/static/extras/obi2020/provas/ProvaOBI2020_f3pu.pdf` returns 404.
+- Rights search: no copyright/licence/terms/redistribution statement found on the official site
+  (14 pages checked); `docs/inventory.json` records status `unresolved`.
+- Sampled booklet covers to validate modality/level/phase; found naming differences (site
+  `Fase 1/2/3` vs cover `Fase Local/Estadual/Nacional`), 2016–2017 `pu` booklets titled
+  "Modalidade Universitária", and `ProvaOBI2024_f3ps.pdf` whose cover says "Nível 2".
+
+### manifests
+- Downloaded the booklet to `/tmp/opencode/pdf/booklet.pdf` and read the extracted
+  statements and constraints on PDF pages 3–11.
+- Verified local toolchains: Python 3.12, Node 24, GCC/G++ 13, Java 21, Go 1.22,
+  rustc 1.94, kotlinc 2.4, Groovy 6, mcs/mono.
+- Planned Big-O: Festa Junina n1, Dieta n, Cafeteria n1, Gráfico de Barras ne2
+  (grid output is Θ(N·H), worst case quadratic because N and Xi are both ≤ 100).
+
+### PROGRESS
+| `package-2024` | 2024 | 64 | 0 | 0 | 0 | 0% | n/d | ausente |
+| `package-2025` | 2025 | 60 | 4 | 0 | 0 | 7% | n/d | ausente |
+
+**Total `.xide` do pipeline por ano:** 4 / 346 convertíveis.
+
+**`.xide` reais no repositório:** 4 (inclui piloto `Festa Junina`; catálogo mesclado se `merge_catalogue` for rodado).
+
+### scan-2020
+- `docs/agent-reports/scan-2020.md` (this report; appended entry, timestamped
+  2026-12-11T02:42:31Z)
+- No other files were edited. (Harmless `fontTools` pypdf warnings about
+  embedded fonts were printed to stderr; they do not affect layout detection.)
+
+Status: done
+
+### scan-2021
+- `data/scans/2021/summary.json` (aggregate shown above)
+- `docs/agent-reports/scan-2021.md` (this report)
+
+No other files were edited.
+
+Status: done
+
+### scan-2022
+
+Only the 12 `programming-nome-arquivo` booklets are `convertible: true`
+(46 tasks). No source type in `obi-2022-sources.json` was rejected as unsupported;
+everything listed was scanned.
+
+Status: done
+
+### scan-2023
+- Per-PDF records: `data/scans/2023/<slug>.json`
+- Machine-readable totals: `data/scans/2023/summary.json`
+- Source inventory: `data/obi-2023-sources.json`
+- Scanner: `scripts/scan_all.py` (unmodified); classifier `scripts/scrape_obi.py` (unmodified)
+
+Status: done
+
+### scan-2024
+- `GabaritoOBI2024_f1i1.pdf` re-downloaded and text-extracted read-only to
+  confirm `unknown` content (answer key: `# <title>` lines, `N. X` answers;
+  15 answers matching `questionCount: 15` on the matching `ProvaOBI2024_f1i1`
+  booklet).
+
+Status: done
+
+### scan-2025
+- Per-PDF: `data/scans/2025/<slug>.json` (33)
+- Summary: `data/scans/2025/summary.json` (1)
+- Evidence source: `data/obi-2025-sources.json`
+- Scanner (unmodified): `scripts/scan_all.py`, `scripts/scrape_obi.py`
+
+Status: done
+
+### site-qa
+  `docs/PROJECT-STRUCTURE.md` say the archive entry is `enunciado.pdf`, while
+  the importer writes `statement.pdf`; `docs/IMPORT.md` mentions a 2000 ms
+  default while the importer uses a 15,000 ms base.
+- No OBI PDF, exercise card, or catalogue data was added to the repository.
+
+Status: done
+
+### worker
+  passed. Recorded as a real marginal-limit observation; the harness now uses the
+  worker default 5000 ms for Java.
+- Re-verified no validation containers/networks remain and the pre-existing
+  `xide-ogro-*`/`infra-mysql-1` containers are still up.
+
+Status: done
